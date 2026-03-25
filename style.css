@@ -1,0 +1,403 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HERO (Imagen grande inicial) */
+.hero {
+    height: 100vh;
+    background: url("img/fondo.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px 40px;
+    border-radius: 60px;
+    transform: translateY(160px);
+}
+
+.btn {
+    padding: 16px 35px;
+    background: linear-gradient(135deg, #7b00ff, #00eaff);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+
+    box-shadow: 0 0 25px rgba(123, 0, 255, 0.5);
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+/* CATALOGO */
+.catalogo {
+    padding: 80px 10%;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.catalogo h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.producto {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-10px);
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.producto h3 {
+    margin-bottom: 10px;
+}
+
+.producto p {
+    margin-bottom: 15px;
+    color: #00eaff;
+    font-weight: bold;
+}
+
+.producto button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #7b00ff, #00eaff);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.producto button:hover {
+    transform: scale(1.1);
+}
+
+/* CONTENEDOR GENERAL */
+.catalogo {
+    background: #0f0f0f;
+    color: white;
+    padding: 80px 5%;
+}
+
+/* DIVISION EN DOS */
+.catalogo-contenedor {
+    display: flex;
+    gap: 40px;
+}
+
+/* CATEGORIAS */
+.categorias {
+    width: 25%;
+    background: #151515;
+    padding: 25px;
+    border-radius: 15px;
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+}
+
+.categorias h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.categorias ul {
+    list-style: none;
+}
+
+.categorias li {
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #1f1f1f;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.categorias li:hover {
+    background: linear-gradient(135deg, #7b00ff, #00eaff);
+    transform: translateX(5px);
+}
+
+/* AREA PRODUCTOS */
+.productos-area {
+    width: 75%;
+}
+
+.productos-area h2 {
+    margin-bottom: 30px;
+}
+
+/* GRID PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* CARD PRODUCTO */
+.producto {
+    background: #181818;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+.producto img {
+    width: 100%;          /* Ocupa todo el ancho del contenedor */
+    height: 220px;        /* 🔥 Todas tendrán la misma altura */
+    object-fit: cover;    /* Recorta sin deformar la imagen */
+    border-radius: 10px;  /* Opcional: esquinas suaves */
+}
+
+.descripcion {
+    font-size: 14px;
+    color: #f8f8f8;
+    margin-bottom: 10px;
+}
+
+.precio {
+    color: #f700ff;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.producto button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #7b00ff, #00eaff);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.producto button:hover {
+    transform: scale(1.05);
+}
+
+/* ===== CARRITO ESTÁTICO MODERNO ===== */
+
+.carrito-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #111;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.carrito-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 26px;
+    background: linear-gradient(90deg, #00eaff, #7b00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Lista */
+#lista-carrito {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#lista-carrito li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+#lista-carrito li:hover {
+    background: #222;
+}
+
+/* Botón quitar */
+.btn-eliminar {
+    background: #ff4d4d;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-eliminar:hover {
+    background: #ff1a1a;
+}
+
+/* Footer */
+.carrito-footer {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.total {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #00eaff;
+}
+
+/* Botones */
+.botones-carrito button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.btn-vaciar {
+    background: #555;
+    color: white;
+}
+
+.btn-vaciar:hover {
+    background: #777;
+}
+
+.btn-pagar {
+    background: linear-gradient(135deg, #7b00ff, #00eaff);
+    color: white;
+}
+
+.btn-pagar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0,234,255,0.6);
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a2e);
+    min-height: 100vh;
+}
+
+/* ===== BOTÓN SOPORTE ===== */
+
+.btn-soporte {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #7b00ff, #00eaff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(0,234,255,0.4);
+    transition: 0.3s;
+}
+
+.btn-soporte:hover {
+    transform: scale(1.08);
+}
+
+/* ===== MODAL ===== */
+
+.modal-soporte {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.contenido-soporte {
+    background: #111;
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 40px rgba(0,234,255,0.3);
+    position: relative;
+}
+
+.contenido-soporte h2 {
+    margin-bottom: 15px;
+    background: linear-gradient(90deg, #00eaff, #7b00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.info-soporte p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.cerrar {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.btn-cerrar-soporte {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #7b00ff, #00eaff);
+    color: white;
+    cursor: pointer;
+}

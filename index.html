@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="hero">
+    <div class="hero-content">
+        <a href="#catalogo" class="btn">Ver Productos</a>
+    </div>
+</section>
+
+<!-- CATALOGO -->
+<section id="catalogo" class="catalogo">
+
+    <div class="catalogo-contenedor">
+
+        <!-- CATEGORIAS -->
+        <aside class="categorias">
+            <h2>Categorías</h2>
+            <ul>
+                <li onclick="filtrarProductos('todos')">Todos</li>
+                <li onclick="filtrarProductos('celulares')">Celulares</li>
+                <li onclick="filtrarProductos('drones')">Drones</li>
+                <li onclick="filtrarProductos('portatiles')">Portátiles</li>
+                <li onclick="filtrarProductos('pcgamer')">PC Gamer</li>
+            </ul>
+        </aside>
+
+        <!-- PRODUCTOS -->
+        <div class="productos-area">
+            <h2>Productos</h2>
+
+            <div class="productos">
+
+                <!-- ================= CELULARES ================= -->
+
+                <div class="producto" data-categoria="celulares">
+                    <h3>HUAWEI Mate X7</h3>
+                    <p class="precio">$9.499.000</p>
+                    <button onclick="agregarAlCarrito('HUAWEI Mate X7', 9499000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="celulares">
+                    <h3>Galaxy S26 Ultra</h3>
+                    <p class="precio">$5.499.000</p>
+                    <button onclick="agregarAlCarrito('Galaxy S26 Ultra', 5499000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="celulares">
+                    <h3>Galaxy Z Fold7</h3>
+                    <p class="precio">$4.200.000</p>
+                    <button onclick="agregarAlCarrito('Galaxy Z Fold7', 4200000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="celulares">
+                    <h3>iPhone 16 Pro Max</h3>
+                    <p class="precio">$6.999.000</p>
+                    <button onclick="agregarAlCarrito('iPhone 16 Pro Max', 6999000)">Comprar</button>
+                </div>
+
+                <!-- ================= DRONES ================= -->
+
+                <div class="producto" data-categoria="drones">
+                    <h3>Dron Pro X</h3>
+                    <p class="precio">$2.500.000</p>
+                    <button onclick="agregarAlCarrito('Dron Pro X', 2500000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="drones">
+                    <h3>Dron SkyMaster 4K</h3>
+                    <p class="precio">$3.200.000</p>
+                    <button onclick="agregarAlCarrito('Dron SkyMaster 4K', 3200000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="drones">
+                    <h3>Dron Mini Air</h3>
+                    <p class="precio">$1.800.000</p>
+                    <button onclick="agregarAlCarrito('Dron Mini Air', 1800000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="drones">
+                    <h3>Dron Phantom Ultra</h3>
+                    <p class="precio">$4.100.000</p>
+                    <button onclick="agregarAlCarrito('Dron Phantom Ultra', 4100000)">Comprar</button>
+                </div>
+
+                <!-- ================= PORTATILES ================= -->
+
+                <div class="producto" data-categoria="portatiles">
+                    <h3>MacBook Pro M4</h3>
+                    <p class="precio">$8.200.000</p>
+                    <button onclick="agregarAlCarrito('MacBook Pro M4', 8200000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="portatiles">
+                    <h3>ASUS ZenBook 14</h3>
+                    <p class="precio">$4.300.000</p>
+                    <button onclick="agregarAlCarrito('ASUS ZenBook 14', 4300000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="portatiles">
+                    <h3>HP Pavilion X360</h3>
+                    <p class="precio">$3.900.000</p>
+                    <button onclick="agregarAlCarrito('HP Pavilion X360', 3900000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="portatiles">
+                    <h3>Dell XPS 15</h3>
+                    <p class="precio">$6.500.000</p>
+                    <button onclick="agregarAlCarrito('Dell XPS 15', 6500000)">Comprar</button>
+                </div>
+
+                <!-- ================= PC GAMER ================= -->
+
+                <div class="producto" data-categoria="pcgamer">
+                    <h3>PC Gamer RTX 5090</h3>
+                    <p class="precio">$12.000.000</p>
+                    <button onclick="agregarAlCarrito('PC Gamer RTX 5090', 12000000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="pcgamer">
+                    <h3>PC Gamer Ryzen 9</h3>
+                    <p class="precio">$9.500.000</p>
+                    <button onclick="agregarAlCarrito('PC Gamer Ryzen 9', 9500000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="pcgamer">
+                    <h3>PC Gamer Intel i9</h3>
+                    <p class="precio">$10.200.000</p>
+                    <button onclick="agregarAlCarrito('PC Gamer Intel i9', 10200000)">Comprar</button>
+                </div>
+
+                <div class="producto" data-categoria="pcgamer">
+                    <h3>PC Gamer Compact RGB</h3>
+                    <p class="precio">$7.800.000</p>
+                    <button onclick="agregarAlCarrito('PC Gamer Compact RGB', 7800000)">Comprar</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CARRITO -->
+<div class="carrito-container">
+    <h2>Carrito de Compras</h2>
+    <ul id="lista-carrito"></ul>
+    <p>Total: $<span id="total">0</span></p>
+    <button onclick="vaciarCarrito()">Vaciar</button>
+    <button onclick="pagar()">Pagar</button>
+</div>
+
+<!-- BOTÓN SOPORTE -->
+<button class="btn-soporte" onclick="abrirSoporte()">Soporte</button>
+
+<!-- MODAL SOPORTE -->
+<div class="modal-soporte" id="modalSoporte">
+
+    <div class="contenido-soporte">
+        <span class="cerrar" onclick="cerrarSoporte()">✖</span>
+
+        <h2>Soporte Cyber Store</h2>
+        <p>¿Necesitas ayuda? Contáctanos:</p>
+
+        <div class="info-soporte">
+            <p>📧 cyberstore_soporte@gmail.com</p>
+            <p>📞 +57 2345676781</p>
+        </div>
+
+        <button class="btn-cerrar-soporte" onclick="cerrarSoporte()">
+            Cerrar
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
