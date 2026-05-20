@@ -85,3 +85,34 @@ window.onclick = function(event) {
         modal.style.display = "none";
     }
 };
+// ABRIR MODAL DE PAGO
+function pagar() {
+
+    const carrito = document.getElementById("lista-carrito");
+
+    if (carrito.children.length === 0) {
+
+        alert("El carrito está vacío");
+        return;
+    }
+
+    document.getElementById("modalPago").style.display = "flex";
+}
+
+// CERRAR MODAL
+function cerrarPago() {
+
+    document.getElementById("modalPago").style.display = "none";
+}
+
+// CONFIRMAR PAGO
+document.getElementById("formPago").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    alert("✅ Pago realizado correctamente");
+
+    cerrarPago();
+
+    vaciarCarrito();
+});

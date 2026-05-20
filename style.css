@@ -312,7 +312,7 @@
 
 .btn-pagar {
     background: linear-gradient(135deg, #7b00ff, #00eaff);
-    color: white;
+    color: rgb(23, 76, 223);
 }
 
 .btn-pagar:hover {
@@ -400,4 +400,75 @@ body {
     background: linear-gradient(135deg, #7b00ff, #00eaff);
     color: white;
     cursor: pointer;
+}
+/* ========================= */
+/* MODAL PAGO */
+/* ========================= */
+
+.modal-pago {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.contenido-pago {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    color: white;
+    position: relative;
+    border: 2px solid cyan;
+    box-shadow: 0 0 20px cyan;
+}
+
+.contenido-pago h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contenido-pago input,
+.contenido-pago select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+}
+
+.fila {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-pagar-final {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #00eaff, #7b00ff);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-pagar-final:hover {
+    transform: scale(1.03);
+}
+
+.cerrar {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    cursor: pointer;
+    font-size: 20px;
 }

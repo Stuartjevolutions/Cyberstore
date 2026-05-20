@@ -157,6 +157,47 @@
     <button onclick="pagar()">Pagar</button>
 </div>
 
+<!-- MODAL DE PAGO -->
+<div class="modal-pago" id="modalPago">
+
+    <div class="contenido-pago">
+
+        <span class="cerrar" onclick="cerrarPago()">✖</span>
+
+        <h2>Pago Cyber Store</h2>
+
+        <form id="formPago">
+
+            <input type="text" placeholder="Nombre completo" required>
+
+            <input type="text" placeholder="Número de tarjeta" maxlength="16" required>
+
+            <div class="fila">
+
+                <input type="text" placeholder="MM/AA" maxlength="5" required>
+
+                <input type="password" placeholder="CVV" maxlength="3" required>
+
+            </div>
+
+            <select required>
+                <option value="">Método de pago</option>
+                <option>Visa</option>
+                <option>MasterCard</option>
+                <option>Nequi</option>
+                <option>PSE</option>
+            </select>
+
+            <button type="submit" class="btn-pagar-final">
+                Confirmar Pago
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
 <!-- BOTÓN SOPORTE -->
 <button class="btn-soporte" onclick="abrirSoporte()">Soporte</button>
 
