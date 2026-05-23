@@ -116,3 +116,135 @@ document.getElementById("formPago").addEventListener("submit", function(e) {
 
     vaciarCarrito();
 });
+/* =========================
+   PERFIL USUARIO
+========================= */
+
+function abrirPerfil(){
+    document.getElementById("modalPerfil").style.display = "flex";
+
+    let sesion = localStorage.getItem("sesionActiva");
+
+    if(sesion){
+        cargarPerfil();
+    }else{
+        mostrarLogin();
+    }
+}
+
+function cerrarPerfil(){
+    document.getElementById("modalPerfil").style.display = "none";
+}
+
+function mostrarRegistro(){
+    document.getElementById("loginBox").style.display = "none";
+    document.getElementById("registroBox").style.display = "block";
+    document.getElementById("perfilBox").style.display = "none";
+}
+
+function mostrarLogin(){
+    document.getElementById("loginBox").style.display = "block";
+    document.getElementById("registroBox").style.display = "none";
+    document.getElementById("perfilBox").style.display = "none";
+}
+
+function registrarUsuario(){
+
+    let usuario = {
+        nombres: document.getElementById("regNombre").value,
+        apellidos: document.getElementById("regApellido").value,
+        direccion: document.getElementById("regDireccion").value,
+        telefono: document.getElementById("regTelefono").value,
+        usuario: document.getElementById("regUsuario").value,
+        password: document.getElementById("regPassword").value,
+        cupones: "10% OFF - BIENVENIDO"
+    };
+
+    if(
+        usuario.nombres === "" ||
+        usuario.apellidos === "" ||
+        usuario.direccion === "" ||
+        usuario.telefono === "" ||
+        usuario.usuario === "" ||
+        usuario.password === ""
+    ){
+        document.getElementById("mensajeRegistro").innerText =
+        "Completa todos los campos";
+        return;
+    }
+
+    localStorage.setItem("usuarioCyberStore", JSON.stringify(usuario));
+
+    document.getElementById("mensajeRegistro").innerText =
+    "Usuario registrado correctamente";
+
+    setTimeout(() => {
+        mostrarLogin();
+    }, 1000);
+}
+
+function loginUsuario(){
+
+    let usuarioGuardado =
+    JSON.parse(localStorage.getItem("usuarioCyberStore"));
+
+    let usuario = document.getElementById("loginUsuario").value;
+
+    let password = document.getElementById("loginPassword").value;
+
+    if(!usuarioGuardado){
+        document.getElementById("mensajeLogin").innerText =
+        "No existe ningún usuario registrado";
+        return;
+    }
+
+    if(
+        usuario === usuarioGuardado.usuario &&
+        password === usuarioGuardado.password
+    ){
+
+        localStorage.setItem("sesionActiva", "true");
+
+        cargarPerfil();
+
+    }else{
+
+        document.getElementById("mensajeLogin").innerText =
+        "Usuario o contraseña incorrectos";
+
+    }
+}
+
+function cargarPerfil(){
+
+    let usuario =
+    JSON.parse(localStorage.getItem("usuarioCyberStore"));
+
+    document.getElementById("loginBox").style.display = "none";
+
+    document.getElementById("registroBox").style.display = "none";
+
+    document.getElementById("perfilBox").style.display = "block";
+
+    document.getElementById("perfilNombre").innerText =
+    usuario.nombres;
+
+    document.getElementById("perfilApellido").innerText =
+    usuario.apellidos;
+
+    document.getElementById("perfilDireccion").innerText =
+    usuario.direccion;
+
+    document.getElementById("perfilTelefono").innerText =
+    usuario.telefono;
+
+    document.getElementById("perfilCupones").innerText =
+    usuario.cupones;
+}
+
+function cerrarSesion(){
+
+    localStorage.removeItem("sesionActiva");
+
+    mostrarLogin();
+}

@@ -222,6 +222,101 @@
 
 </div>
 
+<!-- BOTÓN PERFIL -->
+<button class="btn-perfil" onclick="abrirPerfil()">
+    Perfil
+</button>
+
+<!-- MODAL PERFIL -->
+<div class="modal-perfil" id="modalPerfil">
+
+    <div class="contenido-perfil">
+
+        <span class="cerrar" onclick="cerrarPerfil()">✖</span>
+
+        <!-- LOGIN -->
+        <div id="loginBox">
+
+            <h2>Iniciar Sesión</h2>
+
+            <input type="text" id="loginUsuario" placeholder="Usuario">
+
+            <input type="password" id="loginPassword" placeholder="Contraseña">
+
+            <button class="btn-login" onclick="loginUsuario()">
+                Ingresar
+            </button>
+
+            <br><br>
+
+            <button class="btn-login" onclick="mostrarRegistro()">
+                Registrarse
+            </button>
+
+            <p id="mensajeLogin"></p>
+
+        </div>
+
+        <!-- REGISTRO -->
+        <div id="registroBox" style="display:none;">
+
+            <h2>Registro</h2>
+
+            <input type="text" id="regNombre" placeholder="Nombres">
+
+            <input type="text" id="regApellido" placeholder="Apellidos">
+
+            <input type="text" id="regDireccion" placeholder="Dirección">
+
+            <input type="text" id="regTelefono" placeholder="Teléfono">
+
+            <input type="text" id="regUsuario" placeholder="Usuario">
+
+            <input type="password" id="regPassword" placeholder="Contraseña">
+
+            <button class="btn-login" onclick="registrarUsuario()">
+                Crear Cuenta
+            </button>
+
+            <br><br>
+
+            <button class="btn-cerrar-perfil" onclick="mostrarLogin()">
+                Volver
+            </button>
+
+            <p id="mensajeRegistro"></p>
+
+        </div>
+
+        <!-- PERFIL -->
+        <div id="perfilBox" style="display:none;">
+
+            <h2>Mi Perfil</h2>
+
+            <div class="datos-perfil">
+
+                <p><strong>Nombres:</strong> <span id="perfilNombre"></span></p>
+
+                <p><strong>Apellidos:</strong> <span id="perfilApellido"></span></p>
+
+                <p><strong>Dirección:</strong> <span id="perfilDireccion"></span></p>
+
+                <p><strong>Teléfono:</strong> <span id="perfilTelefono"></span></p>
+
+                <p><strong>Cupones:</strong> <span id="perfilCupones"></span></p>
+
+            </div>
+
+            <button class="btn-cerrar-perfil" onclick="cerrarSesion()">
+                Cerrar Sesión
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
 <script src="script.js"></script>
 
 </body>

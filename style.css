@@ -472,3 +472,170 @@ body {
     cursor: pointer;
     font-size: 20px;
 }
+/* =========================
+   PERFIL USUARIO FUTURISTA
+========================= */
+
+.btn-perfil{
+    position: fixed;
+    bottom: 95px;
+    right: 30px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #7b00ff, #b300ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(179,0,255,0.5);
+    transition: 0.3s;
+    z-index: 999;
+}
+
+.btn-perfil:hover{
+    transform: scale(1.08);
+}
+
+/* MODAL */
+
+.modal-perfil{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+/* CONTENIDO */
+
+.contenido-perfil{
+    background: #111;
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    color: white;
+    position: relative;
+
+    border: 2px solid #a100ff;
+
+    box-shadow:
+    0 0 15px rgba(161,0,255,0.5),
+    0 0 40px rgba(123,0,255,0.4);
+
+    animation: aparecerPerfil 0.3s ease;
+}
+
+@keyframes aparecerPerfil{
+    from{
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.contenido-perfil h2{
+    margin-bottom: 25px;
+    font-size: 28px;
+
+    background: linear-gradient(90deg, #d000ff, #7b00ff);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* INPUTS */
+
+.contenido-perfil input{
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #1f1f1f;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.contenido-perfil input:focus{
+    border: 1px solid #b300ff;
+
+    box-shadow:
+    0 0 10px rgba(179,0,255,0.6);
+}
+
+/* BOTONES */
+
+.btn-login,
+.btn-cerrar-perfil{
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(135deg, #7b00ff, #d000ff);
+
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover,
+.btn-cerrar-perfil:hover{
+    transform: scale(1.04);
+
+    box-shadow:
+    0 0 15px rgba(208,0,255,0.6);
+}
+
+/* DATOS PERFIL */
+
+.datos-perfil{
+    text-align: left;
+    margin-top: 20px;
+}
+
+.datos-perfil p{
+    margin: 12px 0;
+    padding: 12px;
+    border-radius: 12px;
+    background: #1a1a1a;
+    border-left: 3px solid #b300ff;
+}
+
+/* MENSAJES */
+
+#mensajeLogin,
+#mensajeRegistro{
+    margin-top: 15px;
+    color: #d000ff;
+    font-size: 14px;
+}
+
+/* CERRAR */
+
+.contenido-perfil .cerrar{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+.contenido-perfil .cerrar:hover{
+    color: #d000ff;
+    transform: rotate(90deg);
+}
